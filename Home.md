@@ -1,1 +1,4 @@
-Welcome to the 21CSR026 wiki!
+git init
+git add .
+git commit -m "first commit"
+git push -u origin main
